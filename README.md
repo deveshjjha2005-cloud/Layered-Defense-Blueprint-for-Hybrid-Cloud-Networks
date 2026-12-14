@@ -1,0 +1,2 @@
+# Layered-Defense-Blueprint-for-Hybrid-Cloud-Networks
+A Layered Defense Blueprint for Hybrid Cloud Networks is a defense-in-depth architecture that stacks independent, overlapping security controls across on-premises data centers and public or private clouds. Instead of relying on a single perimeter, it closes policy gaps between environments so a failure at one layer doesn't expose the whole network
